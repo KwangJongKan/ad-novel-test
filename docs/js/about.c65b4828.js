@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkvuex_study"]=self["webpackChunkvuex_study"]||[]).push([[594],{5282:function(u,n,t){t.r(n),t.d(n,{default:function(){return o}});var e=t(6768);const s={class:"about"};function a(u,n){return(0,e.uX)(),(0,e.CE)("div",s,[...n[0]||(n[0]=[(0,e.Lk)("h1",null,"This is an about page",-1)])])}var r=t(1241);const c={},i=(0,r.A)(c,[["render",a]]);var o=i}}]);
+//# sourceMappingURL=about.c65b4828.js.map
